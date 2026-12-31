@@ -111,6 +111,13 @@ is about that difference.
 7. **Boot** the stick with F12, choose *macOS Base System*, erase the second partition as APFS in Disk Utility,
    and install.
 
+## Shared findings from peer builds
+
+Measured results from the 240H original and peer 7D51/7D55 builds — what was tried and ruled out,
+the working performance stack, and the audio/brightness/video-decode status — are consolidated in
+[FINDINGS.md](FINDINGS.md) (from issues #1, #2/#4, #5 and #6). Read it before changing power limits,
+SMBIOS or audio layout: several expensive-looking knobs are verified dead ends on this chassis.
+
 ## Known limits and what to expect
 
 - With the base `EFI/` alone, there is no graphics acceleration (UEFIGraphicsFB). The accelerated desktop needs the
